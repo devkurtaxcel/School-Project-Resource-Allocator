@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "name": "Steering Compliance Check",
+  "description": "Before implementing any new feature, verify that the solution follows the steering document, respects tech stack and architecture rules, ensures no non-goals are introduced, and confirms business logic is placed in custom hooks",
+  "version": "1",
+  "when": {
+    "type": "preTaskExecution"
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Before implementing this task, verify:\n1. Solution follows the steering document guidelines\n2. Tech stack rules are respected (React, Vite, JavaScript only - no TypeScript, no external state libraries, no routing)\n3. Architecture rules are followed (business logic in custom hooks, presentational components, localStorage persistence)\n4. No non-goals are introduced (no auth, no backend, no multi-project, no database)\n5. Business logic will be placed in custom hooks under src/hooks/\n\nConfirm compliance or flag any concerns before proceeding."
+  }
+}

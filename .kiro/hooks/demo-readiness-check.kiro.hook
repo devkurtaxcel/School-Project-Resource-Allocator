@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "name": "Demo Readiness Check",
+  "description": "Before final demo, ensure no console errors, verify localStorage persistence, confirm all CRUD operations work, check risk status updates, validate contribution imbalance calculation, and confirm charts update reactively",
+  "version": "1",
+  "when": {
+    "type": "userTriggered"
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Perform a comprehensive demo readiness check:\n1. Check for console errors in the browser\n2. Verify localStorage persistence works (data survives page refresh)\n3. Confirm all CRUD operations function correctly for expenses and tasks (Create, Read, Update, Delete)\n4. Confirm risk status updates correctly based on deadline and progress\n5. Confirm contribution imbalance calculation works (shows who paid more/less)\n6. Confirm charts update reactively when data changes\n\nReport any issues found or confirm the app is demo-ready."
+  }
+}
